@@ -7,3 +7,5 @@ I build small, useful things, usually with a cup of tea nearby.
 
 **[mazaj](https://github.com/uncleforce/mazaj)** · a tiny tea timer for your terminal<br>
 **[webcam-face-recognition](https://github.com/uncleforce/webcam-face-recognition)** · real-time face recognition, with support for Arabic names
+
+Instagram: [@uncleforce](https://www.instagram.com/uncleforce/) · Discord: `uncleforce`
