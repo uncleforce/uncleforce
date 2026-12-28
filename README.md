@@ -6,6 +6,7 @@
 </picture>
 
 **Mawj** · in the making<br>
+**[worthapr](https://github.com/uncleforce/worthapr)** · check if a GitHub issue is worth your time · `pipx install worthapr`<br>
 **[mazaj](https://github.com/uncleforce/mazaj)** · a tiny tea timer for your terminal · `pipx install mazaj`<br>
 **[webcam-face-recognition](https://github.com/uncleforce/webcam-face-recognition)** · real-time face recognition, with support for Arabic names
 
